@@ -1,0 +1,3 @@
+API_FOOTBALL_KEY=
+# Secondes entre deux appels : 900 pour le forfait gratuit (100/jour), 15 à 60 en payant
+LIVE_INTERVAL=900
